@@ -1,0 +1,31 @@
+/* Write your code here. */
+.social-container {
+  background-image: url("https://assets.ccbp.in/frontend/react-js/social-buttons-bg.png");
+  height: 100vh;
+  background-size: cover;
+}
+
+.social-heading {
+  font-family: "Bree Serif";
+  color: #ffffff;
+  font-size: 25px;
+}
+
+.button {
+  border-radius: 5px;
+  margin: 5px;
+  font-family: "Roboto";
+  font-size: 10px;
+  color: #323f4b;
+  height: 20px;
+  width: auto;
+  border: 0px;
+}
+
+.like-button {
+  background-color: #eab308;
+}
+
+.share-button {
+  background-color: #1d4ed8;
+}
